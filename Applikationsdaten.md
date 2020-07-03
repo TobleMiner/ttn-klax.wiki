@@ -11,6 +11,14 @@ Der wichtigsten Nachrichtentyp, den der Klax versendet sind Applikationsdaten. E
   "type": "app" // Indentifikation diese Pakets als Applikationsdaten
 }
 ```
+Mögliche Payloads sind:
+- historic (nur SML, nur mit älteren Klax Firmwareversionen)
+- filter (nur SML)
+- now (nur SML)
+- serverID (nur SML)
+- deviceID (nur SML)
+- registerFilter (nur MODBUS)
+- modbusRegisterStatus (nur MODBUS)
 
 Eine Beispiel für dekodierte Applikationsdaten mit mehreren Payloads könnte wie folgt aussehen
 ```json

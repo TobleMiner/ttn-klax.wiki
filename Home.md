@@ -1,4 +1,4 @@
-Willkommen zu Dokumentation des TTN parsers für Klax.
+Willkommen zu Dokumentation des TTN Dekoders für den Klax.
 
 # Schnellstart
 Der TTN Klax Dekoder gibt pro Empfangener Nachricht mit Zählerständen ein JSON-Objekt aus. Wenn nur Zählerstände erfasst werden sollen ist das Verarbeiten dieser Objekte ausreichend.

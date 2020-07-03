@@ -12,12 +12,14 @@ Bei erfolgreicher Dekodierung ist das zurückgegebene JSON-Objekt stets von der 
 
 Mögliche Nutzdatentypen sind:
 
-- app
+- [app](../Applikationsdaten)
 - config
 - info
 - registerSearch
 - registerSet
 - modbusSet
+
+Details zum Format der einzelnen Nutzdatentypen finden sich duch Klick auf obenstehende Einträge unter den zugehörigen Wiki-Seiten.
 
 Falls das Dekodieren von Daten aufgrund von Inkonsistenzen innerhalb der Daten fehlschlägt wird `null` zurückgegeben.
 

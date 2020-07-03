@@ -13,7 +13,7 @@ Der wichtigsten Nachrichtentyp, den der Klax versendet sind Applikationsdaten. E
 ```
 Mögliche Payloads sind:
 - historic (nur SML, nur mit älteren Klax Firmwareversionen)
-- filter (nur SML)
+- [filter](Filterdaten-SML) (nur SML)
 - now (nur SML)
 - serverID (nur SML)
 - deviceID (nur SML)

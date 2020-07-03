@@ -9,7 +9,7 @@ Filterdaten enthalten die eigentlichen, durch den Klax aufgenommenen Messwerte. 
     "values": [ // Array der letzen 4 Messwerte
       {
         "valid": true, // Gültigkeit des viertletzten Messwerts, boolean
-        "value": 34000 // viertletzten Messwert, float
+        "value": 34000 // viertletzter Messwert, float
       },
       {
         "valid": true, // Gültigkeit des drittletzten Messwerts, boolean

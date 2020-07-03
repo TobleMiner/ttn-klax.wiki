@@ -12,7 +12,7 @@ Bei erfolgreicher Dekodierung ist das zurückgegebene JSON-Objekt stets von der 
 
 Mögliche Nutzdatentypen sind:
 
-- [app](../Applikationsdaten)
+- [app](Applikationsdaten)
 - config
 - info
 - registerSearch

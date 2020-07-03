@@ -30,7 +30,7 @@ Filterdaten enthalten die eigentlichen, durch den Klax aufgenommenen Messwerte. 
 ```
 
 Ein Beispiel für ein dekodiertes Paket mit Filerdaten sieht wie folgt aus:
-```js
+```json
 {
   "header": {
     "batteryPerc": 100,

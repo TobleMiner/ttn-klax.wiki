@@ -4,7 +4,7 @@ Alle dekodierten Nachrichten enthalten einen Header. Der Header ist stets in der
 {
   "batteryPerc": 100, // Ladezustand der Batterie im KLAX, integer
   "configured": true, // Zeigt an, ob der KLAX zum Auslesen von Daten konfiguriert ist, boolean
-  "deviceType": "SML Klax", // KLAX firmware, entweder "SML Klax" oder "MODBUS KLAX", string
+  "deviceType": "SML Klax", // KLAX firmware, entweder "SML Klax" oder "MODBUS Klax", string
   "meterType": "SML", // Smart Meter Interface-Typ, string
   "version": 1 // Version des KLAX Kommunikationsprotokolls, integer
 }

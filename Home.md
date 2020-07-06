@@ -9,7 +9,7 @@ Diese Objekte haben folgende (vereinfachte) Form:
   "header": {
     "batteryPerc": 100, // Ladezustand der Batterie im KLAX in Prozent, integer
     "configured": true, // Konfigurationszustand des KLAX, boolean
-    "deviceType": "SML Klax", // Typ der KLAX, entweder "SML Klax", oder "MODBUS KLAX", string
+    "deviceType": "SML Klax", // Typ der KLAX, entweder "SML Klax", oder "MODBUS Klax", string
     "meterType": "SML", // Typ der Smart Meter Schnittstelle
     "version": 1 // Version des KLAX-Protokolls
   },

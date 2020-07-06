@@ -46,5 +46,21 @@ Diese Objekte haben folgende (vereinfachte) Form:
 
 Obige Ansicht ist eine starke Vereinfachung der tatsächlich ausgegebenen Daten und dient lediglich als Orientierungspunkt zur besonders schnellen Entwicklung von Prototypen. Genauere Informationen zum Format finden sich in der nächsten Sektion.
 
+# Konfigurationsoptionen
+Am Anfang des Decoders finden sich die folgenden Konfigurationsoptionen:
+
+```js
+// Dump raw regsiter contents without decoding
+var REGISTER_RAW = false;
+// Enable debug console.log
+var DEBUG = true;
+// Use legacy output format, enables old output format for more modern Klax
+var LEGACY_FORMAT = false;
+```
+
+Sowohl `REGISTER_RAW`, wie auch `DEBUG` sind primär zum Debugging des Decoders gedacht. Wenn `REGISTER_RAW` auf `true` gesetzt werden alle Registerdaten als hexadezimaler Rohwert ausgegeben, statt sie zu dekodieren. Das Setzen von `DEBUG` schaltet zusätzliche Debuggingausgaben ein. Sollten diese stören kann `DEBUG` auf `false` gesetzt werden, um diese Ausgaben zu unterdrücken.
+
+Die Option `LEGACY_FORMAT` beeinflusst das Ausgabeformat des Decoders. Sollte bereits eine ältere Version dieses Dekoders im Einsatz sein und die bestehende Umgebung um Klax Sensoren mit Firmware > V0.4 erweitert werden, ohne ein verändertes Ausgabeformat zu unterstützen, kann diese Option auf `true` gesetzt werden.
+
 # Detaillierte Formatbeschreibung
 Eine Detaillierte Beschreibung des Datenformats dieses Parsers ist unter [Datenformat](Datenformat) zu finden. Die detaillierte Dokumentation ist derzeit noch in Arbeit.

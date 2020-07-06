@@ -1,4 +1,4 @@
-Filterdaten enthalten die eigentlichen, durch den Klax aufgenommenen Messwerte. Filterdaten sind eine mögliche Payload von Applikationsdaten. Das dekodierte Format von Filterdaten ist wie folgt strukturiert:
+Filterdaten enthalten die eigentlichen, durch den KLAX aufgenommenen Messwerte. Filterdaten sind eine mögliche Payload von Applikationsdaten. Das dekodierte Format von Filterdaten ist wie folgt strukturiert:
 
 ```js
 {

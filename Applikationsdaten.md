@@ -1,8 +1,8 @@
-Der wichtigsten Nachrichtentyp, den der Klax versendet sind Applikationsdaten. Eine Applikationsdatenübertragung kann mehrer Payloads enthalten. In den Payloads sind die eigentlichen Applikationsdaten verkapselt. Diese werden stets auf Port 3 übertragen und vom Dekoder in folgendes Format dekodiert:
+Der wichtigsten Nachrichtentyp, den der KLAX versendet sind Applikationsdaten. Eine Applikationsdatenübertragung kann mehrer Payloads enthalten. In den Payloads sind die eigentlichen Applikationsdaten verkapselt. Diese werden stets auf Port 3 übertragen und vom Dekoder in folgendes Format dekodiert:
 
 ```js
 {
-  "msgInfo": { // Information zum durch den Klax versendeten Telegramm
+  "msgInfo": { // Information zum durch den KLAX versendeten Telegramm
     "msgCnt": 1, // Gesamtanzahl der Pakete in diesem Telegramm
     "msgIdx": 32, // Monoton steigende Telegrammnummer 
     "msgNum": 1 // 1-basierter Index dieses Pakets im Telegramm
@@ -12,7 +12,7 @@ Der wichtigsten Nachrichtentyp, den der Klax versendet sind Applikationsdaten. E
 }
 ```
 Mögliche Payloads sind:
-- historic (nur SML, nur mit älteren Klax Firmwareversionen)
+- historic (nur SML, nur mit älteren KLAX Firmwareversionen)
 - [filter](Filterdaten-SML) (nur SML)
 - now (nur SML)
 - serverID (nur SML)

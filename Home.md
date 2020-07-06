@@ -1,17 +1,17 @@
-Willkommen zu Dokumentation des TTN Dekoders für den Klax.
+Willkommen zu Dokumentation des TTN Dekoders für den KLAX.
 
 # Schnellstart
-Der TTN Klax Dekoder gibt pro Empfangener Nachricht mit Zählerständen ein JSON-Objekt aus. Wenn nur Zählerstände erfasst werden sollen ist das Verarbeiten dieser Objekte ausreichend.
+Der TTN KLAX Dekoder gibt pro Empfangener Nachricht mit Zählerständen ein JSON-Objekt aus. Wenn nur Zählerstände erfasst werden sollen ist das Verarbeiten dieser Objekte ausreichend.
 
 Diese Objekte haben folgende (vereinfachte) Form:
 ```js
 {
   "header": {
-    "batteryPerc": 100, // Ladezustand der Batterie im Klax in Prozent, integer
-    "configured": true, // Konfigurationszustand des Klax, boolean
-    "deviceType": "SML Klax", // Typ der Klax, entweder "SML Klax", oder "MODBUS Klax", string
+    "batteryPerc": 100, // Ladezustand der Batterie im KLAX in Prozent, integer
+    "configured": true, // Konfigurationszustand des KLAX, boolean
+    "deviceType": "SML Klax", // Typ der KLAX, entweder "SML Klax", oder "MODBUS KLAX", string
     "meterType": "SML", // Typ der Smart Meter Schnittstelle
-    "version": 1 // Version des Klax-Protokolls
+    "version": 1 // Version des KLAX-Protokolls
   },
   "payloads": [ // Array von Payloads aus dem empfangenen Paket
     {
@@ -60,7 +60,7 @@ var LEGACY_FORMAT = false;
 
 Sowohl `REGISTER_RAW`, wie auch `DEBUG` sind primär zum Debugging des Decoders gedacht. Wenn `REGISTER_RAW` auf `true` gesetzt werden alle Registerdaten als hexadezimaler Rohwert ausgegeben, statt sie zu dekodieren. Das Setzen von `DEBUG` schaltet zusätzliche Debuggingausgaben ein. Sollten diese stören kann `DEBUG` auf `false` gesetzt werden, um diese Ausgaben zu unterdrücken.
 
-Die Option `LEGACY_FORMAT` beeinflusst das Ausgabeformat des Decoders. Sollte bereits eine ältere Version dieses Dekoders im Einsatz sein und die bestehende Umgebung um Klax Sensoren mit Firmware > V0.4 erweitert werden, ohne ein verändertes Ausgabeformat zu unterstützen, kann diese Option auf `true` gesetzt werden.
+Die Option `LEGACY_FORMAT` beeinflusst das Ausgabeformat des Decoders. Sollte bereits eine ältere Version dieses Dekoders im Einsatz sein und die bestehende Umgebung um KLAX Sensoren mit Firmware > V0.4 erweitert werden, ohne ein verändertes Ausgabeformat zu unterstützen, kann diese Option auf `true` gesetzt werden.
 
 # Detaillierte Formatbeschreibung
 Eine Detaillierte Beschreibung des Datenformats dieses Parsers ist unter [Datenformat](Datenformat) zu finden. Die detaillierte Dokumentation ist derzeit noch in Arbeit.

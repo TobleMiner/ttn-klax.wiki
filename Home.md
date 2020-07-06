@@ -5,7 +5,7 @@ Der TTN KLAX Dekoder gibt pro Empfangener Nachricht mit Zählerständen ein JSON
 
 ## Legacy
 
-Sollte Sie einen KLAX mit Firmware <= V0.4 verwenden, oder die `LEGACY_FORMAT`-Option aktiviert ist, haben diese Objekte folgende (vereinfachte) Form:
+Sollte Sie einen KLAX mit Firmware <= V0.4 verwenden, oder die `LEGACY_FORMAT`-Option aktiviert sein, haben die Objekte folgende (vereinfachte) Form:
 
 ```js
 {
@@ -40,7 +40,7 @@ Sollte Sie einen KLAX mit Firmware <= V0.4 verwenden, oder die `LEGACY_FORMAT`-O
 
 ## Modern
 
-Sollte Sie einen KLAX mit Firmware >= V1.03 verwenden und die `LEGACY_FORMAT`-Option nicht aktiviert sein, haben diese Objekte folgende (vereinfachte) Form:
+Sollte Sie einen KLAX mit Firmware >= V1.03 verwenden und die `LEGACY_FORMAT`-Option nicht aktiviert sein, haben die Objekte folgende (vereinfachte) Form:
 ```js
 {
   "header": {

@@ -1,9 +1,46 @@
 Willkommen zu Dokumentation des TTN Dekoders für den KLAX.
 
 # Schnellstart
-Der TTN KLAX Dekoder gibt pro Empfangener Nachricht mit Zählerständen ein JSON-Objekt aus. Wenn nur Zählerstände erfasst werden sollen ist das Verarbeiten dieser Objekte ausreichend.
+Der TTN KLAX Dekoder gibt pro Empfangener Nachricht mit Zählerständen ein JSON-Objekt aus. Wenn nur Zählerstände erfasst werden sollen ist das Verarbeiten dieser Objekte ausreichend. Es gibt zwei verschiedene Formate:
 
-Diese Objekte haben folgende (vereinfachte) Form:
+## Legacy
+
+Sollte Sie einen KLAX mit Firmware <= V0.4 verwenden, oder die `LEGACY_FORMAT`-Option aktiviert ist, haben diese Objekte folgende (vereinfachte) Form:
+
+```js
+{
+  "header": {
+    "batteryPerc": 100, // Ladezustand der Batterie im KLAX in Prozent, integer
+    "configured": true, // Konfigurationszustand des KLAX, boolean
+    "deviceType": "SML Klax", // Typ der KLAX, entweder "SML Klax", oder "MODBUS Klax", string
+    "meterType": "SML", // Typ der Smart Meter Schnittstelle
+    "version": 1 // Version des KLAX-Protokolls
+  },
+  "payloads": [ // Array von Payloads aus dem empfangenen Paket
+    {
+      "registers": [ // Daten der Register, standardmäßig nur ein konfiguriertes Register
+        {
+          "dataValid": true, // Gültigkeit der Messwerte, boolean
+          "data_valid": true, // Gültigkeit der Messwerte, für Rückwärtskompatibilität, boolean
+          "unit": "Wh", // Einheit der Messwerte, string
+          "values": [
+            63000, // viertletzter Messwert, float
+            63000, // drittletzter Messwert, float
+            63000, // vorletzter Messwert, float
+            63000  // letzter Messwert, float
+          ]
+        }
+      ],
+      "type": "historic" // Typ der Payload, "historic" für Messwerte
+    }
+  ],
+  "type": "app" // Typ der Paketdaten, "app" für Applikationsdaten
+}
+```
+
+## Modern
+
+Sollte Sie einen KLAX mit Firmware >= V1.03 verwenden und die `LEGACY_FORMAT`-Option nicht aktiviert sein, haben diese Objekte folgende (vereinfachte) Form:
 ```js
 {
   "header": {
@@ -44,7 +81,7 @@ Diese Objekte haben folgende (vereinfachte) Form:
 ```
 **Hinweis**: Auch wenn in obiger Ansicht der erste Eintrag im payload Array die Messdaten enthält kann sich hierauf keinesfalls verlassen werden. Es muss immer das gesamte Array nach den Messdaten durchsucht werden, da diese an beliebiger Stelle stehen können. Die Identifikation der Messwerte kann zuverlässig durch Vergleich des `type` Feldes auf den String `"filter"` durchgeführt werden.
 
-Obige Ansicht ist eine starke Vereinfachung der tatsächlich ausgegebenen Daten und dient lediglich als Orientierungspunkt zur besonders schnellen Entwicklung von Prototypen. Genauere Informationen zum Format finden sich in der nächsten Sektion.
+Obige Ansicht ist eine starke Vereinfachung der tatsächlich ausgegebenen Daten und dient lediglich als Orientierungspunkt zur besonders schnellen Entwicklung von Prototypen. Genauere Informationen zum Format finden sich in der Sektion [Detaillierte Formatbeschreibung](../Home#detaillierte-formatbeschreibung).
 
 # Konfigurationsoptionen
 Am Anfang des Decoders finden sich die folgenden Konfigurationsoptionen:
